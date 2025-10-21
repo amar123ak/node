@@ -1,0 +1,1 @@
+This is a simple Node.js HTTP server created using the built-in `http` module — fully customized by **Amarendra Reddy**.
